@@ -1,0 +1,14 @@
+{
+  "main": "dist/bundle.cjs",
+  "output": "dist/sea-prep.blob",
+  "disableExperimentalSEAWarning": true,
+  "useSnapshot": false,
+  "useCodeCache": false,
+  "assets": {
+    "public/index.html": "public/index.html",
+    "public/auto-ui.js": "public/auto-ui.js",
+    "public/status-ui.js": "public/status-ui.js",
+    "public/link-ui.js": "public/link-ui.js",
+    "public/vault-ui.js": "public/vault-ui.js"
+  }
+}
